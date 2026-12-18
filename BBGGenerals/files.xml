@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="1c8f5d3e-fdde-44c8-9abb-3452203a39be" version="1">
+  <Properties>
+    <Name>BBG_GENERALS_ART</Name>
+    <Description>Unit art for the BBG great generals (same models as the other generals of their era)</Description>
+    <Teaser>BBG generals art</Teaser>
+    <Authors>BBG</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <Dependencies>
+    <Mod id="1B28771A-C749-434B-9053-D1380C553DE9" title="Expansion: Rise and Fall" />
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </Dependencies>
+  <InGameActions>
+    <UpdateArt id="BBG_GeneralsArt">
+      <Properties>
+        <LoadOrder>100</LoadOrder>
+      </Properties>
+      <File>BBG Generals Art.dep</File>
+    </UpdateArt>
+  </InGameActions>
+  <Files>
+    <File>ArtDefs/Units_Great_People.artdef</File>
+    <File>BBG Generals Art.dep</File>
+  </Files>
+</Mod>
