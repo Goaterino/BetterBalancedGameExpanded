@@ -28,8 +28,7 @@ def get_mod_folders():
         'SteelThunderUnits',
         'Wonders/AreciboObservatory',
         'Wonders/PorcelainTower',
-        'BBGArtReplacement',
-        'BBGGenerals', 'BBGTeutonicKnight'
+        'BBGArtReplacement'
     ]
 
 def combine_modinfo_files():

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Release ModID-->
-<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09152f6f3e00" version="201"> -->
+<Mod id="2a0aa96a-a31c-4ce2-87ec-09152f6f3e00" version="201">
 <!-- WIP ModID-->
-<Mod id="2a0aa96a-a31c-4ce2-87ec-09144f6f3e00" version="202">
+<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09144f6f3e00" version="201"> -->
   <Properties>
-    <Name>BBG Expanded 2.2 (bêta)</Name>
+    <Name>BBG Expanded 2.1</Name>
     <Description>Expansion of new civs</Description>
     <Authors>Albro, Apeul, Calcifer, ChimpanG, Chrisy15, Del, Deliverator, JFD, Janboruta, Leugi, Lime, Merrick, Pebbleton, Rıaın, SailorCat, SeelingCat, Sukritact, p0kiehl, thecrazyscotsman (alphabetical order)</Authors>
     <SpecialThanks>Alexxis, Brackenspore, Cat, ChimpanG, Chrisy, Civ, Community, Darth, DarthKyofu, Dray, Enigma, JFD, LeeS, Leugi, Merrowin, Modding, Relic, Sailor, SailorCat, SeelingCat, Senshidenshi, Sloth, Sukritact, TranquilSilence, Zebenji, Zharques, p0khiel, zebenji (alphabetical order)</SpecialThanks>
@@ -1270,18 +1270,6 @@
 
 <UpdateArt id="NewAction">
 <File>BBGArtReplacement/MC_MasterTemplate.dep</File>
-</UpdateArt>
-<UpdateArt id="BBG_GeneralsArt">
-<Properties>
-<LoadOrder>100</LoadOrder>
-</Properties>
-<File>BBGGenerals/BBG Generals Art.dep</File>
-</UpdateArt>
-<UpdateArt id="BBG_TeutonicKnightArt">
-<Properties>
-<LoadOrder>100</LoadOrder>
-</Properties>
-<File>BBGTeutonicKnight/BBG Teutonic Knight Art.dep</File>
 </UpdateArt>
 </InGameActions>
 <Files>
@@ -5088,25 +5076,6 @@
 <File>Wonders/PorcelainTower/Platforms/Windows/BLPs/WonderMovie.blp</File>
 <File>Wonders/PorcelainTower/Text/Porcelain_Tower_Text.xml</File>
 
-<File>BBGGenerals/ArtDefs/Units_Great_People.artdef</File>
-<File>BBGGenerals/BBG Generals Art.dep</File>
-<File>BBGTeutonicKnight/ArtDefs/Unit_Bins.artdef</File>
-<File>BBGTeutonicKnight/ArtDefs/Units.artdef</File>
-<File>BBGTeutonicKnight/BBG Teutonic Knight Art.dep</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/units/units.blp</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_Knight_albedo_Knight_tint</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_ao</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_gloss</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_metalness</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_normal0</File>
-<File>BBGTeutonicKnight/Platforms/Windows/BLPs/SHARED_DATA/TEXTURE_Knight_normal1</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/units/units.blp</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_DiffuseTint_Knight_albedo_Knight_tint</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_ao</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_gloss</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_metalness</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_normal0</File>
-<File>BBGTeutonicKnight/Platforms/MacOS/BLPs/SHARED_DATA/TEXTURE_Knight_normal1</File>
 <File>BBGArtReplacement/ArtDefs/FallbackLeaders.artdef</File>
 <File>BBGArtReplacement/MC_MasterTemplate.Art.xml</File>
 <File>BBGArtReplacement/MC_MasterTemplate.dep</File>
