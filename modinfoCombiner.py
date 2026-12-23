@@ -17,6 +17,7 @@ def get_mod_folders():
         'Europe/Austria',
         'Europe/GaulVercingetorix',
         'Europe/Goths',
+        'Europe/IcelandIngolfur',
         'Europe/PolandStanislaw',
         'Mediterranean/MacedonOlympias',
         'Mediterranean/PhoeniciaAhiram',
@@ -24,8 +25,14 @@ def get_mod_folders():
         'Meso/TheoticuanasTeotihuacan',
         'Meso/Taino',
         'Meso/TainoAnacaona',
+        'MiddleEast/Armenia',
+        'MiddleEast/ArmeniaTigranes',
+        'MiddleEast/BabylonEnnigaldi',
         'NorthAmerica/ThuleKiviuq',
+        'SouthEastAsia/Malaysia',
+        'SouthEastAsia/MalaysiaIskandar',
         'SteelThunderUnits',
+        'UnitExpansion',
         'Wonders/AreciboObservatory',
         'Wonders/PorcelainTower',
         'BBGArtReplacement'
@@ -94,6 +101,7 @@ def combine_modinfo_files():
     extraDependencies["A1100FC4-70F2-4129-AC27-2A65A685ED08"] = "LOC_BYZANTIUM_GAUL_MOD_TITLE"
     extraDependencies["E2749E9A-8056-45CD-901B-C368C8E83DEB"] = "LOC_MACEDONIA_PERSIA_MOD_TITLE"
     extraDependencies["9ED63236-617C-45A6-BB70-8CB6B0BE8ED2"] = "LOC_JULIUS_CAESAR_MOD_TITLE"
+    extraDependencies["8424840C-92EF-4426-A9B4-B4E0CB818049"] = "LOC_BABYLON_MOD_TITLE"
     dependenciesStr = ''
     for key, value in extraDependencies.items():
         dependenciesStr += f'    <Mod id="{key}" title="{value}"/>\n'

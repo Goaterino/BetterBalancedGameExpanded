@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by Ed Beach (Firaxis Games) -->
+<GameData>
+	<LocalizedText>
+		<!--LEADER-->
+		<Row Tag="LOC_LEADER_MER_ENNIGALDI_NAME" Language="en_US">
+			<Text>Ennigaldi</Text>
+		</Row>
+		<!--DOM-->
+		<Row Tag="LOC_LOADING_INFO_LEADER_MER_ENNIGALDI" Language="en_US">
+			<Text>Desire of the Moon God, High Priestess of Ur, and avid collector of antiquity - Ennigaldi-nanna, you schooled the priestesses of Ur and taught languages, performed rites, wrote tablets and built displays - and your efforts led to the creation of the first museum in recorded history, within the walls of your sacred home, with items excavated by yourself and your father. A woman of many talents, you are called upon once more to serve the Moon God and bring wisdom of ages to the Babylonian Empire.</Text>
+		</Row>
+		<!--Traits-->
+		<Row Tag="LOC_TRAIT_LEADER_MER_ENNIGALDI_ABILITY_NAME" Language="en_US">
+			<Text>E-Gig-Par</Text>
+		</Row>
+		<Row Tag="LOC_TRAIT_LEADER_MER_ENNIGALDI_ABILITY_DESCRIPTION" Language="en_US">
+			<Text>When first unlocking a tech from each era, receive a random [ICON_TechBoosted] Eureka from the preceding era. +3 [ICON_Culture] Culture from Antiquity Sites. +2 [ICON_GreatWork_Sculpture] Great Work slots in the Palace. +100% [ICON_Tourism] Tourism from Artifacts. Antiquity Sites appear at Recorded History.</Text>
+		</Row>
+		<!--Civilopedia-->
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_TITLE" Language="en_US">
+			<Text>Ennigaldi</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_SUBTITLE" Language="en_US">
+			<Text>Entu of Ur</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_QUOTE" Language="en_US">
+			<Text>The priestess, the desire of the Moon-god.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_HISTORY_PARA_1" Language="en_US">
+			<Text>Ennigaldi-Nanna, also known as Bel-Shalti-Nanna and commonly called just Ennigaldi, was a princess of the Neo-Babylonian Empire and high priestess (entu) of Ur. As the first entu in six centuries, serving as the "human wife" of the moon-god Sin, Ennigaldi held large religious and political power. She is most famous today for founding a museum in Ur c. 530 BC. Ennigaldi's museum showcased, cataloged, and labelled artifacts from the preceding 1,500 years of Mesopotamian history and is often considered to have been the first museum in world history.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_HISTORY_PARA_2" Language="en_US">
+			<Text>Ennigaldi was a daughter of Nabonidus, who ruled as king of Babylon from 556 to 539 BC. She had at least three siblings: the brother Belshazzar and the sisters Ina-Esagila-risat and Akkabuʾunma. Nabonidus was genealogically unconnected to previous Babylonian kings but he might have been married to a daughter of the previous ruler Nebuchadnezzar II, which would make Ennigaldi and her siblings into Nebuchadnezzar's grandchildren. The name of their mother is unknown but she may have been the figure remembered in later tradition under the name Nitocris.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_HISTORY_PARA_3" Language="en_US">
+			<Text>Her father, Nabonidus, had great interest in archaeology. He conducted extensive excavations, included more allusions to past rulers in his writings than most other kings, and is the earliest known person in history to attempt to chronologically date archaeological artifacts. Ennigaldi's interest in archaeology and history probably stemmed from her father. he reign of Ennigaldi's father came to an end when the Neo-Babylonian Empire was conquered by Cyrus the Great of the Achaemenid Empire in 539 BC. Nabonidus appears to have been allowed to live and retire in peace, perhaps to Carmania. The change in government does not appear to have impacted Ennigaldi's position in Ur since she founded a museum containing artifacts from past Mesopotamian civilizations, located about five hundred feet southeast of the ziggurat. Ennigaldi's museum is often considered the first museum in world history.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_HISTORY_PARA_4" Language="en_US">
+			<Text>Some of the objects on display may have been personally excavated by Ennigaldi and her father. Most of the artifacts dated to the 20th century BC, though the collection covered a timespan of about 1,500 years (c. 2100–600 BC). Ennigaldi developed a research program around the museum's collection of artifacts and she was presumably herself responsible for cataloging and labelling the collections. Among the items on display were artifacts that had once belonged to Nebuchadnezzar II, a ceremonial mace-head, a Kassite boundary stele, as well as a statue of Shulgi, a famous Sumerian king of Ur, which had been carefully restored to preserve the inscriptions on it. The museum included clay tablets and cones with inscriptions containing descriptions of the objects written in three different languages, including Sumerian. The museum was also equipped with tablets listing the objects on display; the earliest known museum catalogs.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_CAPSULE_BODY" Language="en_US">
+			<Text>Ennigaldi's Babylon can plan ahead, with advanced spawning and vision of Antiquity Sites you can settle your cities around them and build culture. As an avid historian and antiquarian, Ennigaldi learns from the past, and will gain techs from previous eras when entering into new ones.</Text>
+		</Row>
+		<Row Tag="LOC_PEDIA_LEADERS_PAGE_LEADER_MER_ENNIGALDI_CHAPTER_DETAILED_BODY" Language="en_US">
+			<Text>Ennigaldi will seek to expand and settle on prime antiquity site locations ahead of time, planning for the future when Archaeology becomes more mainstream.</Text>
+		</Row>
+	</LocalizedText>
+</GameData>

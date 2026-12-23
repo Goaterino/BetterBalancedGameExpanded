@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="9e827507-c669-4e35-90ae-3305cc938f19" version="1">
+  <Properties>
+    <Name>Merrick's Ennigaldi (Babylon)</Name>
+    <Description>Adds Ennigaldi, a Princess and High Priestest of Babylon, that founded potentially the first museum in recorded history.</Description>
+    <CustomProperties></CustomProperties>
+    <Created>1729688479</Created>
+    <Teaser>Adds Ennigaldi, a Princess and High Priestest of Babylon, that founded potentially the first museum in recorded history.</Teaser>
+    <Authors>Merrick</Authors>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </Dependencies>
+  <References>
+    <Mod id="8424840C-92EF-4426-A9B4-B4E0CB818049" title="LOC_BABYLON_MOD_TITLE" />
+  </References>
+  <ActionCriteria>
+    <Criteria id="MER_ENNIGALDI">
+      <LeaderPlayable>
+        <LeaderPlayable>Players:StandardPlayers::LEADER_HAMMURABI,StandardPlayers::LEADER_HAMMURABI,Players:Expansion1_Players::LEADER_HAMMURABI,Players:Expansion2_Players::LEADER_HAMMURABI</LeaderPlayable>
+      </LeaderPlayable>
+    </Criteria>
+  </ActionCriteria>
+  <FrontEndActions>
+    <UpdateArt id="NewAction">
+      <File>Merrick's Ennigaldi (Babylon).dep</File>
+    </UpdateArt>
+    <UpdateColors id="NewAction">
+      <File>Core/Ennigaldi_Colours.sql</File>
+    </UpdateColors>
+    <UpdateDatabase id="NewAction">
+      <File>Core/Ennigaldi_Config.sql</File>
+    </UpdateDatabase>
+    <UpdateIcons id="NewAction">
+      <File>Core/Ennigaldi_IconDefinitions.sql</File>
+    </UpdateIcons>
+    <UpdateText id="NewAction">
+      <File>Core/Ennigaldi_GameText.xml</File>
+    </UpdateText>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateArt id="NewAction">
+      <File>Merrick's Ennigaldi (Babylon).dep</File>
+    </UpdateArt>
+    <UpdateIcons id="NewAction">
+      <File>Core/Ennigaldi_IconDefinitions.sql</File>
+    </UpdateIcons>
+    <UpdateColors id="NewAction">
+      <File>Core/Ennigaldi_Colours.sql</File>
+    </UpdateColors>
+    <UpdateDatabase id="NewAction">
+      <File>Core/Ennigaldi_GameDefines.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="NewAction">
+      <File>Core/Ennigaldi_GameText.xml</File>
+      <File>Core/Ennigaldi_Diplotexts.sql</File>
+    </UpdateText>
+  </InGameActions>
+  <Files>
+    <File>ArtDefs/FallbackLeaders.artdef</File>
+    <File>ArtDefs/Leaders.artdef</File>
+    <File>Core/Ennigaldi_Colours.sql</File>
+    <File>Core/Ennigaldi_Config.sql</File>
+    <File>Core/Ennigaldi_Diplotexts.sql</File>
+    <File>Core/Ennigaldi_GameDefines.sql</File>
+    <File>Core/Ennigaldi_GameText.xml</File>
+    <File>Core/Ennigaldi_IconDefinitions.sql</File>
+    <File>Core/Support.sql</File>
+    <File>Merrick's Ennigaldi (Babylon).dep</File>
+    <File>Platforms/MacOS/BLPs/LeaderFallbacks.blp</File>
+    <File>Platforms/MacOS/BLPs/UI/Icons.blp</File>
+    <File>Platforms/Windows/BLPs/LeaderFallbacks.blp</File>
+    <File>Platforms/Windows/BLPs/UI/Icons.blp</File>
+  </Files>
+</Mod>

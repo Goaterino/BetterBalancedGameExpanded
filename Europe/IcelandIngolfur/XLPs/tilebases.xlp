@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>1</major>
+		<minor>0</minor>
+		<build>0</build>
+		<revision>0</revision>
+	</m_Version>
+	<m_ClassName text="TileBase"/>
+	<m_PackageName text="landmarks/tilebases"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaer_A"/>
+			<m_ObjectName text="DIS_Suk_Torfbaer_A"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaer_B"/>
+			<m_ObjectName text="DIS_Suk_Torfbaer_B"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaer_C"/>
+			<m_ObjectName text="DIS_Suk_Torfbaer_C"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaer_D"/>
+			<m_ObjectName text="DIS_Suk_Torfbaer_D"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_CTY_Suk_Iceland_Palace"/>
+			<m_ObjectName text="DIS_CTY_Suk_Iceland_Palace"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_CLA_Average_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_CLA_Average_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_CLA_Breathtaking_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_CLA_Breathtaking_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_CLA_Charming_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_CLA_Charming_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_IND_Average_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_IND_Average_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_IND_Breathtaking_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_IND_Breathtaking_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_IND_Charming_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_IND_Charming_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_MOD_Average_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_MOD_Average_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_MOD_Breathtaking_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_MOD_Breathtaking_Base"/>
+		</Element>
+		<Element>
+			<m_EntryID text="DIS_Suk_Torfbaeir_MOD_Charming_Base"/>
+			<m_ObjectName text="DIS_Suk_Torfbaeir_MOD_Charming_Base"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>LINUX</Element>
+		<Element>MACOS</Element>
+		<Element>IOS</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>
+
