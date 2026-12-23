@@ -67,7 +67,7 @@
 				<m_Fields>
 					<m_Values>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_Visible"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
@@ -85,7 +85,7 @@
 							<m_ParamName text="Visible_BottomRight"/>
 						</Element>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_Revealed"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
@@ -112,7 +112,7 @@
 				<m_Fields>
 					<m_Values>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_Pillaged_Visible"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
@@ -130,7 +130,7 @@
 							<m_ParamName text="Visible_BottomRight"/>
 						</Element>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_Pillaged_Revealed"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
@@ -157,7 +157,7 @@
 				<m_Fields>
 					<m_Values>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_UnderConstruction_Visible"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
@@ -175,7 +175,7 @@
 							<m_ParamName text="Visible_BottomRight"/>
 						</Element>
 						<Element class="AssetObjects..BLPEntryValue">
-							<m_EntryName text=""/>
+							<m_EntryName text="LeuPreserve_UnderConstruction_Revealed"/>
 							<m_XLPClass text="StrategicView_Sprite"/>
 							<m_XLPPath text="StrategicView_Districts.xlp"/>
 							<m_BLPPackage text="strategicview/strategicview_districts"/>
