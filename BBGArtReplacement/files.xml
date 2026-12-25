@@ -32,7 +32,6 @@
   </InGameActions>
   <Files>
     <File>ArtDefs/FallbackLeaders.artdef</File>
-    <File>MC_MasterTemplate.Art.xml</File>
     <File>MC_MasterTemplate.dep</File>
     <File>Platforms/MacOS/BLPs/LeaderFallbacks.blp</File>
     <File>Platforms/MacOS/BLPs/UI/Icons.blp</File>

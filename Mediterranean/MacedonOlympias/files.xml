@@ -50,7 +50,6 @@
         <LoadOrder>10</LoadOrder>
       </Properties>
       <File>Core/MacedonOlympias_GameDefines.sql</File>
-      <File>Core/MacedonOlympias_ModSupport.sql</File>
     </UpdateDatabase>
     <UpdateText id="UpdateText">
       <File>Core/MacedonOlympias_GameText.xml</File>

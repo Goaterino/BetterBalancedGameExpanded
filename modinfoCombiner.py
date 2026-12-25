@@ -109,14 +109,15 @@ def combine_modinfo_files():
         dependenciesStr += f'    <Mod id="{key}" title="{value}"/>\n'
     newFileStr = f'''<?xml version="1.0" encoding="UTF-8"?>
 <!-- Release ModID-->
-<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09152f6f3e00" version="201"> -->
+<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09152f6f3e00" version="30000"> -->
 <!-- WIP ModID-->
-<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09144f6f3e00" version="201"> -->
+<!-- <Mod id="2a0aa96a-a31c-4ce2-87ec-09144f6f3e00" version="30000"> -->
   <Properties>
     <Name>BBG Expanded WIP</Name>
     <Description>Expansion of new civs</Description>
     <Authors>{', '.join(sorted_authors)} (alphabetical order)</Authors>
     <SpecialThanks>{', '.join(sorted_special_thanks)} (alphabetical order)</SpecialThanks>
+    <Version>30000</Version>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
   </Properties>\n'''
     newFileStr += f'<Dependencies>\n{dependenciesStr}</Dependencies>\n'

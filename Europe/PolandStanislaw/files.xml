@@ -50,7 +50,6 @@
         <LoadOrder>10</LoadOrder>
       </Properties>
       <File>Core/PolandStanislawII_GameDefines.sql</File>
-      <File>Core/PolandStanislawII_ModSupport.sql</File>
     </UpdateDatabase>
     <UpdateText id="UpdateText">
       <File>Core/PolandStanislawII_GameText.xml</File>
