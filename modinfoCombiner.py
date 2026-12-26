@@ -31,7 +31,6 @@ def get_mod_folders():
         'MiddleEast/BabylonEnnigaldi',
         'NorthAmerica/ThuleKiviuq',
         'SouthEastAsia/Malaysia',
-        'SouthEastAsia/MalaysiaIskandar',
         'SouthEastAsia/MalaysiaTunPerak',
         'SteelThunderUnits',
         'UnitExpansion',

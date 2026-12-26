@@ -635,33 +635,6 @@
 </UpdateColors>
 
 <UpdateArt id="ArtDep">
-<File>SouthEastAsia/MalaysiaIskandar/CIVITAS [ICON_GREATPERSON] Iskandar.dep</File>
-</UpdateArt>
-<UpdateDatabase id="Iskandar_Setup_DB">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Config.sql</File>
-</UpdateDatabase>
-<UpdateText id="Iskandar_Setup_Text">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Localisation.sql</File>
-</UpdateText>
-<UpdateIcons id="Iskandar_Setup_Icon">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Icons.sql</File>
-</UpdateIcons>
-<UpdateColors id="Iskandar_Setup_Colors">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Colors.sql</File>
-</UpdateColors>
-<UpdateArt id="ArtDep">
 <File>SouthEastAsia/MalaysiaTunPerak/CIVITAS [ICON_GREATPERSON] Tun Perak.dep</File>
 </UpdateArt>
 <UpdateDatabase id="TunPerak_Setup_DB">
@@ -1586,37 +1559,6 @@
 <File>SouthEastAsia/Malaysia/Core/Malaysia_Scripts.lua</File>
 </AddGameplayScripts>
 
-<UpdateArt id="ArtDep">
-<File>SouthEastAsia/MalaysiaIskandar/CIVITAS [ICON_GREATPERSON] Iskandar.dep</File>
-</UpdateArt>
-<UpdateDatabase id="Iskandar_DB">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Leader.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_UA.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Agenda.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Strategy.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_ModSupport.sql</File>
-</UpdateDatabase>
-<UpdateText id="Iskandar_Text">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Localisation.sql</File>
-</UpdateText>
-<UpdateIcons id="Iskandar_Icons">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Icons.sql</File>
-</UpdateIcons>
-<UpdateColors id="Iskandar_Colors">
-<Properties>
-<LoadOrder>110</LoadOrder>
-</Properties>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Colors.sql</File>
-</UpdateColors>
 <UpdateArt id="ArtDep">
 <File>SouthEastAsia/MalaysiaTunPerak/CIVITAS [ICON_GREATPERSON] Tun Perak.dep</File>
 </UpdateArt>
@@ -5312,23 +5254,6 @@
 <File>SouthEastAsia/Malaysia/XLPs/TileBase.xlp</File>
 <File>SouthEastAsia/Malaysia/XLPs/Units.xlp</File>
 
-<File>SouthEastAsia/MalaysiaIskandar/ArtDefs/LeaderFallback.artdef</File>
-<File>SouthEastAsia/MalaysiaIskandar/ArtDefs/Leaders.artdef</File>
-<File>SouthEastAsia/MalaysiaIskandar/CIVITAS [ICON_GREATPERSON] Iskandar.dep</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Agenda.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Colors.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Config.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Icons.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Leader.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Localisation.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_ModSupport.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_Strategy.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Core/Iskandar_UA.sql</File>
-<File>SouthEastAsia/MalaysiaIskandar/Platforms/MacOS/BLPs/LeaderFallback.blp</File>
-<File>SouthEastAsia/MalaysiaIskandar/Platforms/MacOS/BLPs/UI/Icons.blp</File>
-<File>SouthEastAsia/MalaysiaIskandar/Platforms/Windows/BLPs/LeaderFallback.blp</File>
-<File>SouthEastAsia/MalaysiaIskandar/Platforms/Windows/BLPs/UI/Icons.blp</File>
-<File>SouthEastAsia/MalaysiaIskandar/XLPs/Icons.xlp</File>
 <File>SouthEastAsia/MalaysiaTunPerak/ArtDefs/LeaderFallback.artdef</File>
 <File>SouthEastAsia/MalaysiaTunPerak/ArtDefs/Leaders.artdef</File>
 <File>SouthEastAsia/MalaysiaTunPerak/ArtDefs/Units.artdef</File>
